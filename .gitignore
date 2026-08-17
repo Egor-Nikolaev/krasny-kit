@@ -1,0 +1,8 @@
+# Секреты — НИКОГДА не коммитить
+.env
+.env.*
+!.env.example
+
+# Служебное
+.DS_Store
+node_modules/
